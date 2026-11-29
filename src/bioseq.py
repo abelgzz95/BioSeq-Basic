@@ -12,14 +12,14 @@ longitud = len(adn)
 print("Longitud:", longitud)
 
 # Calcular la composicion nucleotidica
-conteo_a = adn.count("A")
-conteo_t = adn.count("T")
-conteo_c = adn.count("C")
-conteo_g = adn.count("G")
+a = adn.count("A")
+t = adn.count("T")
+c = adn.count("C")
+g = adn.count("G")
 
 # Mostrar la composicion nucleotidica
 print("Composicion nucleotidica:")
-print(" A:", conteo_a)
-print(" T:", conteo_t)
-print(" C:", conteo_c)
-print(" G:", conteo_g)
+print("Adenina:", a)
+print("Timina:", t)
+print("Citosina:", c)
+print("Guanina:", g)

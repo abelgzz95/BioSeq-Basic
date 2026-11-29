@@ -23,3 +23,11 @@ print("Adenina:", a)
 print("Timina:", t)
 print("Citosina:", c)
 print("Guanina:", g)
+# Calcular los porcentajes GC y AT
+gc = (g + c) / longitud * 100
+at = (a + t) / longitud * 100
+
+# Mostrar los porcentajes
+print(f"Contenido GC: {gc:.2f} %")
+print(f"Contenido AT: {at:.2f} %")
+

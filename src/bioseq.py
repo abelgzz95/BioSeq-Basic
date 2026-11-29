@@ -2,6 +2,11 @@
 # Solicitar una secuencia de ADN
 adn = input("Introduce una secuencia de ADN: ").strip().upper()
 
+# Validar la secuencia: no vacia y solo A, T, C, G
+if not adn or any(base not in "ATCG" for base in adn):
+    print("Error: secuencia de ADN no valida")
+    raise SystemExit(1)
+
 # Mostrar la secuencia introducida
 print("Secuencia introducida:", adn)
 

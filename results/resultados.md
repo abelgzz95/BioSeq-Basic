@@ -20,8 +20,6 @@ Pruebas ejecutadas con `python src/bioseq.py` sobre la version con validacion, e
 
 ## Pruebas del complemento inverso
 
-Aportación asignada a Fernando López Espinoza.
-
 Fecha de ejecución: 29 de noviembre de 2026. Se ejecutó `python3 src/bioseq.py` en un proceso independiente por cada entrada (Python 3.14.6), mediante una comprobación automatizada que capturó la salida completa y el código de salida.
 
 | Entrada | Esperado | Observado | Coincide |

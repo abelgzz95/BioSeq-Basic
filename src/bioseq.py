@@ -36,3 +36,11 @@ at = (a + t) / longitud * 100
 print(f"Contenido GC: {gc:.2f} %")
 print(f"Contenido AT: {at:.2f} %")
 
+# Obtener el complemento inverso de la secuencia
+tabla = str.maketrans("ATCG", "TAGC")
+complementaria = adn.translate(tabla)
+complemento_inverso = complementaria[::-1]
+
+# Mostrar el complemento inverso
+print("Complemento inverso:", complemento_inverso)
+
